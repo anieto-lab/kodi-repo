@@ -18,7 +18,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.flixtor" name="Flixtor" version="1.27.23" provider-name="Flixtor">
+<addon id="plugin.video.flixtor" name="Flixtor" version="1.27.24" provider-name="Flixtor">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.inputstreamhelper" version="0.6.1"/>
@@ -35,7 +35,8 @@
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v1.27.23 - The Fire TV remote's Play/Pause button keeps resuming a video after a long pause. Flixtor sets Kodi's "Keep audio device alive" audio setting to Always, once per device.
+        <news>v1.27.24 - Publishes Flixtor Horizon 1.0.10: browse by genre from the Search tab. No add-on changes.
+v1.27.23 - The Fire TV remote's Play/Pause button keeps resuming a video after a long pause. Flixtor sets Kodi's "Keep audio device alive" audio setting to Always, once per device.
 v1.27.22 - Saves your place when you pause and every 30 seconds while playing, so a title resumes where you left it even if the Fire TV closes Kodi. Publishes Flixtor Horizon 1.0.9.
 v1.27.21 - Home shelves share requests, history rows load cached details together, and season navigation reuses episode information. Horizon uses one loading indicator when playback starts.
 v1.27.20 - Episodes show their own synopsis, Flixtor Horizon shows IMDb and Rotten Tomatoes ratings, and Continue Watching and Watched episodes offer Go to Show, and every title menu lists the same actions in the same order as Title details, showing only the watched toggle that applies. TMDb Helper no longer logs folder errors every ten minutes. Publishes Flixtor Horizon 1.0.8.
@@ -72,7 +73,7 @@ v1.24.0 - Much faster browsing (compressed transfers, pages cached across naviga
 v1.23.0 - Automatic daily cache cleanup, "View cache storage usage" report, and per-cache clear buttons in Settings &gt; Maintenance.</news>
     </extension>
 </addon>
-<addon id="skin.flixtor.horizon" name="Flixtor Horizon" provider-name="Flixtor Horizon" version="1.0.9">
+<addon id="skin.flixtor.horizon" name="Flixtor Horizon" provider-name="Flixtor Horizon" version="1.0.10">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
         <import addon="plugin.video.flixtor" version="1.27.20" />
@@ -86,7 +87,8 @@ v1.23.0 - Automatic daily cache cleanup, "View cache storage usage" report, and 
     <extension point="xbmc.addon.metadata">
         <summary lang="en">A fast, cinematic home for Flixtor.</summary>
         <description lang="en">Flixtor Horizon puts Flixtor first: Continue Watching, trending titles and favorites on a fast, remote-friendly home screen built for Fire TV. Based on Arctic Horizon 2 by jurialmunkey, used under CC BY-NC-SA 4.0.</description>
-        <news>v1.0.9 - The picture behind the selected title no longer sticks on an earlier title while you browse, and the playback controls hide by themselves three seconds after your last button press once playback is running.
+        <news>v1.0.10 - The Search tab has a Browse by genre row: choose Movies or TV Shows, then a genre, to see that genre's titles with the newest first.
+v1.0.9 - The picture behind the selected title no longer sticks on an earlier title while you browse, and the playback controls hide by themselves three seconds after your last button press once playback is running.
 v1.0.8 - Ratings show IMDb and Rotten Tomatoes only. Title details offers Go to Show for Continue Watching and Watched episodes, with its buttons in the same order as the long-press menu. A new golden-hour startup screen replaces the Kodi logo.
 v1.0.7 - Backdrops wait until you stop scrolling, the row header names the next row, in-progress titles show a progress bar, and long titles fit.</news>
         <platform>all</platform>
